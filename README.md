@@ -17,8 +17,13 @@ Responsive UI – Mobile-friendly design with modern styling (Tailwind CSS/Boots
 
 🛠 Tech Stack
 Frontend: React.js, Redux (or Context API), Tailwind CSS / Bootstrap
+
 Backend: Node.js, Express.js
+
 Database: MongoDB (Mongoose ORM)
+
 Authentication: JWT (JSON Web Tokens), bcrypt
+
 Payments: Stripe / PayPal API
+
 Deployment: Vercel (Frontend), Render/Heroku (Backend), MongoDB
